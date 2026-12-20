@@ -29,7 +29,6 @@ AWS cloud operations, Linux administration, application deployment, CI/CD automa
 |---|---|
 | Rudra Ride | Backend deployment, server configuration, PostgreSQL operations, and scheduled workflows |
 | Insure India | AWS environments, Nginx/Gunicorn, DNS, SSL, database operations, and monitoring |
-| Edu Pravahaa | Application hosting and deployment-related infrastructure |
 
 ## Repository Structure
 
