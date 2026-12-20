@@ -32,6 +32,9 @@ Worked on application deployment and backend infrastructure, including server co
 Worked on AWS-hosted application environments, domain and SSL configuration, Nginx/Gunicorn deployment, database operations, and monitoring/logging.
 
 
+### Edu Pravahaa
+Contributed to application hosting and deployment-related infrastructure work.
+
 ## Currently Improving
 
 - AWS architecture and operational best practices
